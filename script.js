@@ -1,5 +1,5 @@
 // Replace this with your permanent Discord server invite before publishing.
-const DISCORD_INVITE = "https://discord.com";
+const DISCORD_INVITE = "https://discord.gg/W3mNpHhGv7";
 const discordLink = document.getElementById("discord-link");
 if (discordLink) discordLink.href = DISCORD_INVITE;
 document.getElementById("year").textContent = new Date().getFullYear();
